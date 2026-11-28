@@ -1,4 +1,4 @@
-# Cathode Degradation of a PEM Fuel Cell
+# Cathode Degradation of a PEM Fuel Cell (AI-generated)
 
 Modelling, optimization and control study of a proton-exchange-membrane fuel cell (PEMFC)
 cathode as it ages, built on a published long-term durability dataset. The work is split across
@@ -49,7 +49,7 @@ Naming conventions for the EIS files (e.g. `50A_25-2A_ampl_454A_tst`) are docume
 | `Notebooks/` | Python parsers + Jupyter notebooks: build the database, clean the data, do the EIS analysis, fit the thermal model, and export the model inputs for MATLAB. See [`Notebooks/README.md`](Notebooks/README.md). |
 | `degradation_func.m` | Semi-empirical cell-voltage / degradation model (single-call version of the fit). |
 | `fc_stack.m` | Stack voltage/power plus balance-of-plant (compressor + coolant pump) at an operating point. |
-| `data/optimize_operating_point.m` | MSE 422 optimization: maximize net power over pressure, stoichiometry, coolant temperature and humidity (`fmincon` multistart, cross-checked). |
+| `optimize_operating_point.m` | MSE 422 optimization: maximize net power over pressure, stoichiometry, coolant temperature and humidity (`fmincon` multistart, cross-checked). |
 | `data/` | Generated model-input CSVs (`holds.csv`, `hfr_anchor.csv`, `thermal_params.csv`) and bootstrap samples. |
 | `results/` | Optimization outputs: `opt_map.csv`, `voltage_model.mat`, and figures. |
 | `optim_runs.csv` | Logged optimizer runs (`fmincon` vs GA) at ages 0 / 1150 / 2300 h. |
@@ -74,7 +74,7 @@ raw measurements (compressed_data.zip)
   export_matlab.py  → holds.csv, hfr_anchor.csv
         │
         ▼   MATLAB
-  degradation_func.m  (voltage model)  ──►  data/optimize_operating_point.m
+  degradation_func.m  (voltage model)  ──►  optimize_operating_point.m
   fc_stack.m          (stack + BoP)             │
                                                 ▼
                                    results/: opt_map.csv, voltage_model.mat, figures
@@ -126,7 +126,7 @@ Then run the notebooks (`clean_*.ipynb`, `eis_analysis.ipynb`, `temperature_mode
 cleaning, analysis and thermal fit.
 
 MATLAB side (requires the Optimization Toolbox; the control studies require Simulink + Model
-Predictive Control Toolbox): run `data/optimize_operating_point.m` to produce the optimization
+Predictive Control Toolbox): run `optimize_operating_point.m` to produce the optimization
 results, then open the Simulink models in `MISO_simulation/` and `MIMO_simulation/` after running
 their `controller_setup*.m`.
 
