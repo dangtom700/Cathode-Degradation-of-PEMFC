@@ -27,7 +27,7 @@
 clear; clc; close all
 here = fileparts(mfilename('fullpath'));
 if isempty(here), here = pwd; end
-dataDir = fullfile(here, 'MATLAB');
+dataDir = fullfile(here, 'data');
 outDir  = fullfile(here, 'results');
 if ~exist(outDir, 'dir'), mkdir(outDir); end
 
