@@ -1,4 +1,4 @@
-# Cathode Degradation of a PEM Fuel Cell (AI-generated)
+# Cathode Degradation of a PEM Fuel Cell
 
 Modelling, optimization and control study of a proton-exchange-membrane fuel cell (PEMFC)
 cathode as it ages, built on a published long-term durability dataset. The work is split across
