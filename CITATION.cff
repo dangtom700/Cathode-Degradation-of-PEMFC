@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Cathode Degradation of a PEM Fuel Cell: Modelling, Optimization and Adaptive-MPC Control"
+authors:
+  - family-names: Dang
+    given-names: Tom
+    affiliation: "Simon Fraser University"
+type: software
+repository-code: "https://github.com/dangtom700/Cathode-Degradation-of-PEMFC"
+url: "https://github.com/dangtom700/Cathode-Degradation-of-PEMFC"
+version: "1.0.0"
+date-released: "2026-12-02"
+keywords:
+  - PEM fuel cell
+  - cathode degradation
+  - semi-empirical voltage model
+  - adaptive model predictive control
+  - design optimization
+references:
+  - type: article
+    title: "Spatially Resolved Electrochemical Characterization of a PEM Fuel Cell Stack During Durability Testing"
+    authors:
+      - family-names: Fensterle
+        given-names: Eva
+      - family-names: Hunger
+        given-names: Jürgen
+      - family-names: Rabsahl
+        given-names: Frank
+      - family-names: Wilhelm
+        given-names: Florian
+      - family-names: Christensen
+        given-names: "Christian Kolle"
+      - family-names: Benson
+        given-names: Adam
+      - family-names: Al-Khamissi
+        given-names: Rami
+      - family-names: Tregaro
+        given-names: Marine
+      - family-names: Escribano
+        given-names: Sylvie
+      - family-names: Scholta
+        given-names: Joachim
+      - family-names: Hölzle
+        given-names: Markus
+    journal: "International Journal of Hydrogen Energy"
+    volume: 250
+    year: 2026
+    month: 7
+    doi: "10.1016/j.ijhydene.2026.156060"
+    notes: "Art. no. 156060. Durability dataset used to fit the plant model."
